@@ -1,0 +1,68 @@
+[
+  {
+    "id": "1",
+    "name": "Faisalabad Grain Market",
+    "city": "Faisalabad",
+    "mainCrop": "Wheat",
+    "ratePerMaund": 3900,
+    "phone": "041-0000001",
+    "openNow": true,
+    "lat": 31.4504,
+    "lng": 73.135
+  },
+  {
+    "id": "2",
+    "name": "Gojra Grain Market",
+    "city": "Gojra",
+    "mainCrop": "Rice",
+    "ratePerMaund": 4200,
+    "phone": "046-0000002",
+    "openNow": true,
+    "lat": 31.15,
+    "lng": 72.6833
+  },
+  {
+    "id": "3",
+    "name": "Multan Cotton Market",
+    "city": "Multan",
+    "mainCrop": "Cotton",
+    "ratePerMaund": 8500,
+    "phone": "061-0000003",
+    "openNow": true,
+    "lat": 30.1575,
+    "lng": 71.5249
+  },
+  {
+    "id": "4",
+    "name": "Sahiwal Grain Market",
+    "city": "Sahiwal",
+    "mainCrop": "Wheat",
+    "ratePerMaund": 3850,
+    "phone": "040-0000004",
+    "openNow": false,
+    "lat": 30.6682,
+    "lng": 73.1114
+  },
+  {
+    "id": "5",
+    "name": "Sargodha Citrus and Grain Market",
+    "city": "Sargodha",
+    "mainCrop": "Sugarcane",
+    "ratePerMaund": 400,
+    "phone": "048-0000005",
+    "openNow": true,
+    "lat": 32.0836,
+    "lng": 72.6711
+  },
+  {
+    "id": "6",
+    "name": "Okara Grain Market",
+    "city": "Okara",
+    "mainCrop": "Rice",
+    "ratePerMaund": 4100,
+    "phone": "044-0000006",
+    "openNow": true,
+    "lat": 30.8138,
+    "lng": 73.4534
+  }
+]
